@@ -8,6 +8,8 @@
 <link href="https://fonts.googleapis.com/css2?family=Epilogue:wght@400;600;700;900&amp;family=Be+Vietnam+Pro:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
 <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
 <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+
+<!-- Tailwind CSS Config -->
 <script id="tailwind-config">
         tailwind.config = {
             darkMode: "class",
@@ -110,6 +112,7 @@
   </style>
 </head>
 <body class="bg-background text-on-background font-body-md min-h-screen flex flex-col items-center justify-center p-container-margin">
+
 <!-- Top Section: Logo -->
 <div class="flex flex-col items-center justify-center mb-stack-lg">
 <div aria-label="Kemahin Logo" class="w-20 h-20 bg-primary rounded-full flex items-center justify-center mb-stack-sm overflow-hidden">
@@ -117,6 +120,7 @@
 </div>
 <h1 class="font-h1 text-h1 text-primary">Kemahin</h1>
 </div>
+
 <!-- Main Section: Login Card -->
 <main class="w-full max-w-md bg-surface-container-lowest rounded-xl shadow-sm border border-outline-variant/20 p-stack-lg">
 <h2 class="font-h2 text-h2 text-on-surface mb-stack-md text-center">Masuk</h2>
@@ -129,6 +133,7 @@
 <input class="w-full bg-surface pl-10 pr-4 py-3 rounded-lg border border-outline/20 focus:border-primary focus:ring-1 focus:ring-primary outline-none transition-colors font-body-md text-body-md text-on-surface placeholder-on-surface-variant/50" id="email" name="email" placeholder="Masukkan email atau nomor telepon" type="text"/>
 </div>
 </div>
+
 <!-- Password Field -->
 <div>
 <label class="block font-label-bold text-label-bold text-on-surface mb-stack-sm" for="password">Kata Sandi</label>
@@ -144,20 +149,24 @@
 <input class="w-4 h-4 rounded border-outline/30 text-secondary focus:ring-secondary focus:ring-offset-0 bg-surface transition-colors cursor-pointer" id="remember_me" name="remember_me" type="checkbox"/>
 <span class="ml-2 font-label-sm text-label-sm text-on-surface-variant group-hover:text-primary transition-colors">Ingat Saya</span>
 </label>
-<a class="font-label-sm text-label-sm text-secondary hover:text-primary transition-colors" href="#">Lupa Kata Sandi?</a>
+<a class="font-label-sm text-label-sm text-secondary hover:text-primary transition-colors" href="Pop up 1.html">Lupa Kata Sandi?</a>
 </div>
 </div>
-<!-- Primary Action -->
+
+<!-- Primary Action : Masuk -->
+ <!-- Button onclick to beranda -->
 <button class="w-full bg-primary text-on-primary font-label-bold text-label-bold py-3 rounded-lg hover:bg-tertiary-container transition-colors shadow-sm mt-stack-md" type="submit">
                 Masuk
             </button>
 </form>
+
 <!-- Divider -->
 <div class="relative flex items-center py-stack-md">
 <div class="flex-grow border-t border-outline-variant/30"></div>
 <span class="flex-shrink-0 mx-4 text-on-surface-variant font-label-sm text-label-sm">atau masuk dengan</span>
 <div class="flex-grow border-t border-outline-variant/30"></div>
 </div>
+
 <!-- Social Logins -->
 <div class="flex space-x-gutter">
 <button class="flex-1 flex items-center justify-center bg-surface border border-outline/20 py-2 rounded-lg hover:bg-surface-variant transition-colors" type="button">
@@ -167,11 +176,13 @@
 <svg class="w-6 h-6" fill="currentColor" height="24" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg"><path d="M9 8h-3v4h3v12h5v-12h3.642l.358-4h-4v-1.667c0-.955.192-1.333 1.115-1.333h2.885v-5h-3.808c-3.596 0-5.192 1.583-5.192 4.615v3.385z"></path></svg>
 </button>
 </div>
+
 <!-- Registration Link -->
 <div class="mt-stack-lg text-center">
 <p class="font-body-md text-body-md text-on-surface-variant">Belum Punya Akun? <a class="text-secondary font-label-bold text-label-bold hover:text-primary transition-colors" href="#">Daftar</a></p>
 </div>
 </main>
+
 <!-- Footer -->
 <footer class="mt-stack-lg">
 <p class="font-label-sm text-label-sm text-on-surface-variant/60">Kemahin © 2026</p>
